@@ -28,10 +28,10 @@ validated, and nothing important happens without a human saying yes.
       <br><sub>Node.js · WebSocket · 37 tested combat scenarios</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/netoaf/afmarket"><img src="https://raw.githubusercontent.com/netoaf/afmarket/main/docs/cart.jpg" alt="AFMarket cart and checkout"></a>
-      <h3><a href="https://github.com/netoaf/afmarket">AFMarket</a></h3>
-      Marketplace from catalogue to checkout. Stock, wallet and order commit in one transaction.
-      <br><sub>C# · ASP.NET Core MVC · EF Core · SQL Server</sub>
+      <a href="https://github.com/netoaf/refeitorio"><img src="https://raw.githubusercontent.com/netoaf/refeitorio/main/docs/catalogue.jpg" alt="Refeitório product catalogue"></a>
+      <h3><a href="https://github.com/netoaf/refeitorio">Refeitório</a></h3>
+      School cafeteria system. Students order and book meals, staff run the counter, admins plan the menu. The interface never touches the database.
+      <br><sub>C# · ASP.NET Core MVC + Web API · EF Core · SQL Server</sub>
     </td>
   </tr>
   <tr>
