@@ -48,6 +48,10 @@ validated, and nothing important happens without a human saying yes.
   </tr>
 </table>
 
+## Now
+
+Curricular internship (FCT) at Gelpeixe, Loures, Nov 2026 to Mar 2027: evaluating and prototyping an internal e-learning platform on Moodle.
+
 ## Open to
 
 Internships and junior roles in backend, full-stack, automation or QA.
